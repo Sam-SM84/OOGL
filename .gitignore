@@ -1,0 +1,41 @@
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build directories
+Debug/
+Release/
+x64/
+x86/
+**/Debug/
+**/Release/
+**/x64/
+**/x86/
+
+# Compiled files
+*.obj
+*.o
+*.lib
+*.dll
+*.exe
+*.pdb
+*.ilk
+*.idb
+*.pch
+*.ipch
+*.exp
+
+# Build logs and temporary files
+*.log
+*.tlog/
+*.lastbuildstate
+*.cache
+
+# CMake generated files
+CMakeFiles/
+CMakeCache.txt
+cmake-build-*/
